@@ -1,0 +1,6 @@
+{
+  "name": "AI Study Assistant – Smart Learning System",
+  "description": "A smart academic learning dashboard with AI-powered Notes Summarizer, MCQ Generator, Concept Explainer, and AI Study Chat.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
